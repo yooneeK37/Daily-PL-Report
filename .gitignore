@@ -1,0 +1,4 @@
+# reports/ 의 HTML 보고서만 GitHub에 올린다 (원데이터·설정·작업로그는 로컬 전용)
+/*
+!/.gitignore
+!/reports/
